@@ -20,3 +20,7 @@ En la pantalla de juego se encuentran esferas para que el jugador pueda comerlas
 ## LightHouse
 ![Screenshot from 2019-05-18 09-07-48](https://user-images.githubusercontent.com/42522754/57970893-9cffdc80-794c-11e9-877a-cc2ce2be57b4.png)
 Al usar la extensión el reporte de la aplicación es muy parecido al generado con agar.io.
+
+## Despliegue en heroku
+
+[DragonWorld](http://dragonworld-arsw.herokuapp.com/)
