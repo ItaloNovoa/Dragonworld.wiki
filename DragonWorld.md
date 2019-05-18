@@ -1,4 +1,4 @@
-![Fondo](https://github.com/ItaloNovoa/Dragonworld/blob/master/src/main/resources/static/images/fondo4.jpg)# DragonWorld
+# DragonWorld
 
 ## Descripción
 
