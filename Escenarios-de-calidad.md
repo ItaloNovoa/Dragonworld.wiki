@@ -7,11 +7,11 @@ El sistema deberá diseñarse de forma que si a través del tiempo la cantidad d
 
 > **Fuente:** Jugador del sistema.
 >
-> **Estimulo:** Jugar en la Aplicación.
+> **Estimulo:** Al iniciar juego dando click en el botón Play
 >
 > **Entorno:** Aplicación con un tráfico normal de máximo 30 usuarios.
 >
-> **Artefacto:** Módulo al empezar una nueva partida
+> **Artefacto:** Página web
 >
 > **Respuesta:** No hay retardo excesivo al momento de responder peticiones.
 >
@@ -42,13 +42,19 @@ El sistema deberá facilitar una alta disponibilidad, el portal será accesible 
 >
 > **Estímulo:** Acción de ataque y alimentación
 >
-> **Entorno:** Con memoria mínimo de 2 GB de RAM e internet con 5MB de velocidad
+> **Entorno:** Maquina bajo  éstas condiciones
 > 
 > **Artefacto:** Canvas del juego
 >
 > **Respuesta:** Se da respuesta a todas las peticiones del juego con la implementación de elementos concurrentes de forma en que no haya inconsistencias.
 > 
 >**Medida de la Respuesta:** Jugadores atacándose y consumiendo esferas al mismo tiempo con datos consisten
+
+Condiciones : Un usuario con una red sin problemas de conexión con un delay de 5000 ms o menor y con un navegador compatible con la herramienta usada para el despliegue como se muestra en la lista de Navegadores Compatibles y unas condiciones minimas de la maquina como las siguientes:
+- memoria mínimo de 2 GB de RAM
+- internet con 5MB de velocidad de Internet
+- Intel Core i3 4170 3.7GHz como mínimo
+- sin necesidad de una Tarjeta gráfica independiente.
 
 ### Escenario de Usabilidad:
 
@@ -58,11 +64,11 @@ El sistema deberá facilitar una alta disponibilidad, el portal será accesible 
 > 
 >  **Estímulo:** Un usuario jugando por primera vez
 > 
->  **Entorno:** Página web
+>  **Entorno:** módulo de Juego, después de dar clic  en el botón Play
 > 
 >  **Respuesta:** Se especifican bien las instrucciones de juego al iniciar y tiene una estructura sencilla y fácil de  utilizar
 > 
->  **Medida de la Respuesta:** obtiene al menos 50 puntos en menos de un minuto y en sus próximas partidas aumenta paulatinamente su puntaje
+>  **Medida de la Respuesta:**  El numero de clics al iniciar el juego es menor a 4 sin contar el cambio de color. Obtiene al menos 50 puntos en menos de un minuto y en sus próximas partidas aumenta paulatinamente su puntaje
 
 
 ### Escenario de Adaptabilidad
@@ -91,3 +97,5 @@ El sistema deberá facilitar una alta disponibilidad, el portal será accesible 
 • Opera a partir de versión 43
 
 • Vivaldi a partir de versión 1.3.551.30
+
+• Internet explorer 11.735.
