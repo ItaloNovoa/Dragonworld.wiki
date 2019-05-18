@@ -16,3 +16,7 @@ En la pantalla de juego se encuentran esferas para que el jugador pueda comerlas
 
 ## Prueba de Funcionalidad
 [Funcionalidad](https://drive.google.com/file/d/19s_azKZvHOzegAQ6p0-5NzSaAeXQnmvG/view?usp=sharing)
+
+## LightHouse
+![Screenshot from 2019-05-18 09-07-48](https://user-images.githubusercontent.com/42522754/57970893-9cffdc80-794c-11e9-877a-cc2ce2be57b4.png)
+Al usar la extensión el reporte de la aplicación es muy parecido al generado con agar.io.
