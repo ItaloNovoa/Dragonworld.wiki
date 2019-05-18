@@ -8,11 +8,11 @@ DragonWorld es un juego online multijugador, en donde el jugador interpreta a un
 
 En la pantalla de inicio del juego hay dos módulos, en el primero se encuentra los campos para indicar el nickname y el número de la sala, además se encuentra un carrusel para seleccionar el color del dragón que se quiera elegir. En el segundo módulo se encuentra la información acerca de cómo jugar: el movimiento del dragón se realiza siguiendo el mouse, el ataque se realiza haciendo click que hace que el dragón lance su aliento de fuego y la forma en la que el dragón se alimenta de esferas.
 
-(imagen inicio)
+![InicioDragonWorld](src/main/resources/static/images/inicio.PNG)
 
 En la pantalla de juego se encuentran esferas para que el jugador pueda comerlas y aumnetar su puntaje, en la parte superior izquierda se encuentra el puntaje que el jugador logre acumular durante la partida, además de otros jugadores que intentarán eliminar la mayor cantidad de dragones y conseguir la mayoría de esferas, para elevar su puntaje y evolucionar.
 
-(imagen partida)
+![JuegoDragonWorld](src/main/resources/static/images/juego.PNG)
 
 ## Prueba de Funcionalidad
 [Funcionalidad](https://drive.google.com/file/d/19s_azKZvHOzegAQ6p0-5NzSaAeXQnmvG/view?usp=sharing)
