@@ -13,3 +13,4 @@ En la pantalla de inicio del juego hay dos módulos, en el primero se encuentra 
 En la pantalla de juego se encuentran esferas para que el jugador pueda comerlas y aumnetar su puntaje, en la parte superior izquierda se encuentra el puntaje que el jugador logre acumular durante la partida, además de otros jugadores que intentarán eliminar la mayor cantidad de dragones y conseguir la mayoría de esferas, para elevar su puntaje y evolucionar.
 
 (imagen partida)
+[video](https://github.com/ItaloNovoa/Dragonworld/blob/master/Funcionalidad.mp4)
